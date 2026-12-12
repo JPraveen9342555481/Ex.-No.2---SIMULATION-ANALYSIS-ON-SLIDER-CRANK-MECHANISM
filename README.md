@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 12.12.2026
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -8,7 +8,7 @@
 
 
 ## REQUIREMENTS:
-###   ●	Mech Analyzer software.
+###   ●	Virtual Labs software.
 ###   ●	Processor: Minimum 1.5 GHz
 ###   ●	RAM: Minimum 512 MB
 ###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -45,9 +45,14 @@
 
 ## Output
 
+<img width="1137" height="807" alt="image" src="https://github.com/user-attachments/assets/83806007-bff8-4dc7-bd2d-701b3860aa2c" />
 
-### Name:
-### Register Number: 
+<img width="1002" height="415" alt="image" src="https://github.com/user-attachments/assets/257569ca-66e4-484e-8f34-1784f225e4cc" />
+
+
+
+### Name: Praveen J
+### Register Number: 26012599
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
